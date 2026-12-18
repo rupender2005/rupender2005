@@ -63,6 +63,13 @@
 
 ---
 
+### Featured repositories
+
+- [ShopSphere](https://github.com/rupender2005/ShopSphere) — full-stack ecommerce application
+- [Portfolio website](https://github.com/rupender2005/Portfolio_website) — React and Vite portfolio
+- [LeetCode solutions](https://github.com/rupender2005/LeetCode-DS) — C++ problem-solving practice
+- [Weather app](https://github.com/rupender2005/Weather_website) — city and location weather dashboard
+
 ### 🚀 Projects
 
 #### 🌦️ Weather App — *JavaScript, OpenWeather API, CSS3*
